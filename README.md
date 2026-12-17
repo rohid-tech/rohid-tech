@@ -6,13 +6,12 @@ I like projects where hardware and software meet.
 
 **Tech stack**
 
-Languages: C/C++,Java
+Languages: C/C++, C#, Java, Javascript
 
-Tools: Visual Studio Code, KiCad
+Tools: Visual Studio Code, KiCad, Clion and more!
 
-MCUs: ESP32,ATmega-Series, Pico-Series
+MCUs: ESP32,ATmega-Series, STM32-Series Pico-Series
 
-Learning: Javascript, Node.js,Linux
 <!--
 **rohid-tech/rohid-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
